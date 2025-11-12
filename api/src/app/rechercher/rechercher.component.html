@@ -1,0 +1,9 @@
+<div>
+<h3>Rechercher un étudiant</h3>
+
+<input type="number" [(ngModel)]="id" placeholder="Entrer l'ID">
+<button (click)="rechercherEtudiant()">Rechercher</button>
+<p>{{ message}}</p>
+<p><strong>ID :</strong> {{ etudiant.id }}</p>
+<p><strong>Nom :</strong> {{ etudiant.nom }}</p>
+</div>
